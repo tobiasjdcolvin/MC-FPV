@@ -54,6 +54,15 @@ java {
 	targetCompatibility = JavaVersion.VERSION_25
 }
 
+// Ship the license inside the jar, as the MIT license asks.
+jar {
+	def name = project.base.archivesName
+	inputs.property "archivesName", name
+	from("LICENSE") {
+		rename { "${it}_${name.get()}" }
+	}
+}
+
 // configure the maven publication
 publishing {
 	publications {

@@ -3,9 +3,13 @@
 	"id": "fpvdrone",
 	"version": "${version}",
 	"name": "FPV Drone",
-	"description": "Fly an FPV drone in Minecraft.",
-	"authors": [],
-	"license": "All-Rights-Reserved",
+	"description": "Fly an FPV drone in Minecraft with a real RC controller, and race it through hoop courses. Alpha: expect bugs and changes.",
+	"contact": {
+		"sources": "https://github.com/tobiasjdcolvin/MC-FPV",
+		"issues": "https://github.com/tobiasjdcolvin/MC-FPV/issues"
+	},
+	"authors": ["tobiasjdcolvin"],
+	"license": "MIT",
 	"icon": "assets/fpvdrone/icon.png",
 	"environment": "*",
 	"entrypoints": {
