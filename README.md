@@ -1,4 +1,4 @@
-# FPV Drone
+# MC FPV
 
 > **Alpha:** this mod is early and still changing. Expect bugs and balance changes, and back up your worlds.
 
