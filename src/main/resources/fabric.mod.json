@@ -1,0 +1,28 @@
+{
+	"schemaVersion": 1,
+	"id": "fpvdrone",
+	"version": "${version}",
+	"name": "FPV Drone",
+	"description": "Fly an FPV drone in Minecraft.",
+	"authors": [],
+	"license": "All-Rights-Reserved",
+	"icon": "assets/fpvdrone/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["dev.fpvdrone.FpvDrone"],
+		"client": ["dev.fpvdrone.client.FpvDroneClient"]
+	},
+	"mixins": [
+		"fpvdrone.mixins.json",
+		{
+			"config": "fpvdrone.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

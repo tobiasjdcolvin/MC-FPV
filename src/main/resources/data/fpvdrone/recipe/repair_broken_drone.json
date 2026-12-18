@@ -1,0 +1,14 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"category": "equipment",
+	"ingredients": [
+		"fpvdrone:broken_drone",
+		"minecraft:iron_ingot",
+		"minecraft:copper_ingot",
+		"minecraft:gold_ingot",
+		"minecraft:redstone"
+	],
+	"result": {
+		"id": "fpvdrone:drone"
+	}
+}

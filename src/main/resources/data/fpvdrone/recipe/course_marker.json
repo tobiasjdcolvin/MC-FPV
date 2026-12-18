@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"BW",
+		"WB",
+		"S "
+	],
+	"key": {
+		"B": "minecraft:black_wool",
+		"W": "minecraft:white_wool",
+		"S": "minecraft:stick"
+	},
+	"result": {
+		"id": "fpvdrone:course_marker"
+	}
+}

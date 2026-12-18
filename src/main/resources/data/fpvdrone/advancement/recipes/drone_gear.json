@@ -1,0 +1,39 @@
+{
+	"parent": "minecraft:recipes/root",
+	"criteria": {
+		"has_redstone": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:redstone"
+					}
+				]
+			}
+		},
+		"has_broken_drone": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "fpvdrone:broken_drone"
+					}
+				]
+			}
+		}
+	},
+	"requirements": [
+		[
+			"has_redstone",
+			"has_broken_drone"
+		]
+	],
+	"rewards": {
+		"recipes": [
+			"fpvdrone:drone",
+			"fpvdrone:controller",
+			"fpvdrone:goggles",
+			"fpvdrone:repair_broken_drone"
+		]
+	}
+}

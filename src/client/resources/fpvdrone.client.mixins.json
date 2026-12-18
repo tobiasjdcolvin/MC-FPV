@@ -1,0 +1,15 @@
+{
+	"required": true,
+	"package": "dev.fpvdrone.client.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"CameraMixin",
+		"HandsMixin",
+		"LevelExtractorMixin",
+		"MinecraftMixin",
+		"MouseHandlerMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

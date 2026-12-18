@@ -1,0 +1,42 @@
+{
+  "drone.motor": {
+    "subtitle": "subtitles.fpvdrone.drone.motor",
+    "sounds": [
+      {
+        "name": "fpvdrone:drone_motor",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "drone.connect": {
+    "subtitle": "subtitles.fpvdrone.drone.connect",
+    "sounds": [
+      "fpvdrone:drone_connect"
+    ]
+  },
+  "hoop.wrong": {
+    "subtitle": "subtitles.fpvdrone.hoop.wrong",
+    "sounds": [
+      "fpvdrone:wrong_hoop"
+    ]
+  },
+  "goggles.equip": {
+    "subtitle": "subtitles.fpvdrone.goggles.equip",
+    "sounds": [
+      "fpvdrone:goggles_equip"
+    ]
+  },
+  "drone.crash": {
+    "subtitle": "subtitles.fpvdrone.drone.crash",
+    "sounds": [
+      "fpvdrone:drone_crash1",
+      "fpvdrone:drone_crash2"
+    ]
+  },
+  "course.new_best": {
+    "subtitle": "subtitles.fpvdrone.course.new_best",
+    "sounds": [
+      "fpvdrone:new_best"
+    ]
+  }
+}

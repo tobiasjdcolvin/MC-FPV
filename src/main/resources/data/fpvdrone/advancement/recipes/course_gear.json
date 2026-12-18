@@ -1,0 +1,28 @@
+{
+	"parent": "minecraft:recipes/root",
+	"criteria": {
+		"has_white_wool": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:white_wool"
+					}
+				]
+			}
+		}
+	},
+	"requirements": [
+		[
+			"has_white_wool"
+		]
+	],
+	"rewards": {
+		"recipes": [
+			"fpvdrone:small_hoop",
+			"fpvdrone:hoop",
+			"fpvdrone:large_hoop",
+			"fpvdrone:course_marker"
+		]
+	}
+}

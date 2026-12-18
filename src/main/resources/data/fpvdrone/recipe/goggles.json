@@ -1,0 +1,19 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "equipment",
+	"pattern": [
+		"ICI",
+		"PGP",
+		" R "
+	],
+	"key": {
+		"I": "minecraft:iron_ingot",
+		"C": "minecraft:copper_ingot",
+		"G": "minecraft:gold_ingot",
+		"R": "minecraft:redstone",
+		"P": "minecraft:glass_pane"
+	},
+	"result": {
+		"id": "fpvdrone:goggles"
+	}
+}

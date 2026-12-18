@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"CWC",
+		"W W",
+		"CWC"
+	],
+	"key": {
+		"C": "minecraft:orange_wool",
+		"W": "minecraft:white_wool"
+	},
+	"result": {
+		"id": "fpvdrone:hoop",
+		"count": 2
+	}
+}
